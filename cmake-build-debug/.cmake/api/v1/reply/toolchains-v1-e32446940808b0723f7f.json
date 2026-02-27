@@ -1,0 +1,70 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"id" : "Clang",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/lib/clang/18/include",
+						"D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/include"
+					],
+					"linkDirectories" : 
+					[
+						"D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/x86_64-w64-mingw32/lib",
+						"D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/x86_64-w64-mingw32/mingw/lib",
+						"D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/lib",
+						"D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/lib/clang/18/lib/windows"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : 
+					[
+						"mingw32",
+						"unwind",
+						"moldname",
+						"mingwex",
+						"advapi32",
+						"shell32",
+						"user32",
+						"kernel32",
+						"mingw32",
+						"unwind",
+						"moldname",
+						"mingwex",
+						"kernel32"
+					]
+				},
+				"path" : "D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/bin/cc.exe",
+				"version" : "18.1.4"
+			},
+			"language" : "C",
+			"sourceFileExtensions" : 
+			[
+				"c",
+				"m"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"implicit" : {},
+				"path" : "D:/Compiler/LLVM_MinGW/llvm-mingw-20240417-msvcrt-x86_64/bin/windres.exe"
+			},
+			"language" : "RC",
+			"sourceFileExtensions" : 
+			[
+				"rc",
+				"RC"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}

@@ -1,0 +1,8 @@
+[LOG] Initializing Game ...
+[LOG] Initialized Allegro
+[LOG] Initialized Window Display
+[LOG] Initialized Event Queue and Source
+[LOG] Change scene from NULL to menu
+[LOG] Scene menu created, initializing ... 
+[LOG] Start Game Event Loop
+[LOG] Key 219 down

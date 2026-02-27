@@ -1,0 +1,5 @@
+ToolSet: 12.0 w64 (local)@D:\Compiler\LLVM_MinGW\llvm-mingw-20240417-msvcrt-x86_64
+Ninja: 1.12.1@C:\Users\Vincent Jefferson\AppData\Local\Programs\CLion\bin\ninja\win\x64\ninja.exe
+Options: 
+
+Options:-DCMAKE_MAKE_PROGRAM=C:/Users/Vincent Jefferson/AppData/Local/Programs/CLion/bin/ninja/win/x64/ninja.exe

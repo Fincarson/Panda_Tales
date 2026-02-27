@@ -1,0 +1,158 @@
+[
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\UI.c.obj -c D:\\Projects\\Panda_Tales\\Src\\UI.c",
+  "file": "D:/Projects/Panda_Tales/Src/UI.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/UI.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\animation_a.c.obj -c D:\\Projects\\Panda_Tales\\Src\\animation_a.c",
+  "file": "D:/Projects/Panda_Tales/Src/animation_a.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/animation_a.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\animation_b.c.obj -c D:\\Projects\\Panda_Tales\\Src\\animation_b.c",
+  "file": "D:/Projects/Panda_Tales/Src/animation_b.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/animation_b.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\bullet.c.obj -c D:\\Projects\\Panda_Tales\\Src\\bullet.c",
+  "file": "D:/Projects/Panda_Tales/Src/bullet.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/bullet.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\enemy.c.obj -c D:\\Projects\\Panda_Tales\\Src\\enemy.c",
+  "file": "D:/Projects/Panda_Tales/Src/enemy.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/enemy.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\game.c.obj -c D:\\Projects\\Panda_Tales\\Src\\game.c",
+  "file": "D:/Projects/Panda_Tales/Src/game.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/game.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\game_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\game_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/game_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/game_scene.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\leaderboard.c.obj -c D:\\Projects\\Panda_Tales\\Src\\leaderboard.c",
+  "file": "D:/Projects/Panda_Tales/Src/leaderboard.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/leaderboard.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\loading_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\loading_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/loading_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/loading_scene.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\loading_shop_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\loading_shop_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/loading_shop_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/loading_shop_scene.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\losing_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\losing_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/losing_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/losing_scene.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\main.c.obj -c D:\\Projects\\Panda_Tales\\Src\\main.c",
+  "file": "D:/Projects/Panda_Tales/Src/main.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/main.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\map.c.obj -c D:\\Projects\\Panda_Tales\\Src\\map.c",
+  "file": "D:/Projects/Panda_Tales/Src/map.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/map.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\menu_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\menu_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/menu_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/menu_scene.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\monologue.c.obj -c D:\\Projects\\Panda_Tales\\Src\\monologue.c",
+  "file": "D:/Projects/Panda_Tales/Src/monologue.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/monologue.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\monologue2.c.obj -c D:\\Projects\\Panda_Tales\\Src\\monologue2.c",
+  "file": "D:/Projects/Panda_Tales/Src/monologue2.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/monologue2.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\player.c.obj -c D:\\Projects\\Panda_Tales\\Src\\player.c",
+  "file": "D:/Projects/Panda_Tales/Src/player.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/player.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\setting_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\setting_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/setting_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/setting_scene.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\shop.c.obj -c D:\\Projects\\Panda_Tales\\Src\\shop.c",
+  "file": "D:/Projects/Panda_Tales/Src/shop.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/shop.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\shop2.c.obj -c D:\\Projects\\Panda_Tales\\Src\\shop2.c",
+  "file": "D:/Projects/Panda_Tales/Src/shop2.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/shop2.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\start.c.obj -c D:\\Projects\\Panda_Tales\\Src\\start.c",
+  "file": "D:/Projects/Panda_Tales/Src/start.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/start.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\thank_you.c.obj -c D:\\Projects\\Panda_Tales\\Src\\thank_you.c",
+  "file": "D:/Projects/Panda_Tales/Src/thank_you.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/thank_you.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\utility.c.obj -c D:\\Projects\\Panda_Tales\\Src\\utility.c",
+  "file": "D:/Projects/Panda_Tales/Src/utility.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/utility.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\weapon.c.obj -c D:\\Projects\\Panda_Tales\\Src\\weapon.c",
+  "file": "D:/Projects/Panda_Tales/Src/weapon.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/weapon.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\weapon_selection.c.obj -c D:\\Projects\\Panda_Tales\\Src\\weapon_selection.c",
+  "file": "D:/Projects/Panda_Tales/Src/weapon_selection.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/weapon_selection.c.obj"
+},
+{
+  "directory": "D:/Projects/Panda_Tales/cmake-build-debug",
+  "command": "D:\\Compiler\\LLVM_MinGW\\llvm-mingw-20240417-msvcrt-x86_64\\bin\\cc.exe -ID:/Projects/Panda_Tales/Src -ID:/Projects/Panda_Tales -IC:/allegro/include -g -std=gnu11 -fansi-escape-codes -fcolor-diagnostics -fcommon -o CMakeFiles\\Panda_Tales.dir\\Src\\winning_scene.c.obj -c D:\\Projects\\Panda_Tales\\Src\\winning_scene.c",
+  "file": "D:/Projects/Panda_Tales/Src/winning_scene.c",
+  "output": "D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir/Src/winning_scene.c.obj"
+}
+]
