@@ -1,7 +1,7 @@
 # 🎮 Panda Tales
 <p>
   <a href="https://youtu.be/6as5lKUNvD0?si=qlOCERuvBu2SNWwU">
-    <img src="Assets/Main_Menu.png" width="850" alt="Panda Tales">
+    <img src="Assets/main_menu.png" width="850" alt="Panda Tales">
   </a>
 </p>
 
