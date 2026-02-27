@@ -11,6 +11,9 @@
 This game is a 2.5D Game, your goal is to fight the enemies, get coins, buy weapons, and defeat the boss.
 <br>
 
+Gameplay: [YouTube](https://youtu.be/6as5lKUNvD0?si=FECmc8zrjYJVpumw)
+<br>
+
 ## 📝 Note / Disclaimer
 This project is a **public, non-commercial** game made for fun and learning purposes. <br>
 It is not affiliated with or endorsed by any company or franchise referenced in the project. <br>
