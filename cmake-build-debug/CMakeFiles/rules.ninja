@@ -60,7 +60,7 @@ rule VERIFY_GLOBS
 # Rule for cleaning all built files.
 
 rule CLEAN
-  command = C:\Users\VINCEN~1\AppData\Local\Programs\CLion\bin\ninja\win\x64\ninja.exe $FILE_ARG -t clean $TARGETS
+  command = "C:\Users\Vincent Jefferson\AppData\Local\Programs\CLion\bin\ninja\win\x64\ninja.exe" $FILE_ARG -t clean $TARGETS
   description = Cleaning all built files...
 
 
@@ -68,6 +68,6 @@ rule CLEAN
 # Rule for printing all primary targets available.
 
 rule HELP
-  command = C:\Users\VINCEN~1\AppData\Local\Programs\CLion\bin\ninja\win\x64\ninja.exe -t targets
+  command = "C:\Users\Vincent Jefferson\AppData\Local\Programs\CLion\bin\ninja\win\x64\ninja.exe" -t targets
   description = All primary targets available:
 
