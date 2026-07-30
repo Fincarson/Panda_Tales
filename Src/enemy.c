@@ -122,12 +122,6 @@ bool updateEnemy(Enemy* enemy, Map* map, Player* player) {
     int dx;
     int dy;
     if (enemy->status == DYING) {
-        /*
-            [TODO Homework] FINISHED
-
-            Configure the death animation tick for dying animation,
-            Return true when the enemy is dead
-        */
         if (enemy->type == slime) {
             limiter = 8;
             enemy->death_animation_tick++;
@@ -175,12 +169,6 @@ bool updateEnemy(Enemy* enemy, Map* map, Player* player) {
         }
     }
     else {
-        /*
-            [TODO Homework] FINISHED
-
-            Replace delta variable with the function below to start enemy movement
-            Point delta = shortestPath(map, enemy->coord, player->coord);
-        */
 
         Point delta = shortestPath(map, enemy->coord, player->coord);
         Point next, prev = enemy->coord;
@@ -265,11 +253,6 @@ void drawEnemy(Enemy * enemy, Point cam){
         }
     }
     else if(enemy->status == DYING){
-        /*
-            [TODO Homework] FINISHED
-
-            Draw Dying Animation for enemy
-        */
 
         if (enemy->type == slime) {
             int offset = 16 * (int)(enemy->death_animation_tick / (64 / 8));
@@ -302,16 +285,6 @@ void terminateEnemy(void) {
 
 void hitEnemy(Enemy * enemy, int damage, float angle){
 
-    /*  
-        [TODO Homework] FINSIHED
-
-        Decrease the enemy health with damage, if the health < 0, then set the status to DYING
-    
-        enemy->health = ...
-        if(...){
-            enemy->status = DYING;
-        }
-    */
     enemy->health -= damage;
     if (enemy->health <= 0) {
         enemy->status = DYING;
@@ -559,18 +532,6 @@ static bool isCollision(Point enemyCoord, Map* map){
         (enemyCoord.x + TILE_SIZE - 1) / TILE_SIZE >= map->col ||
         (enemyCoord.y + TILE_SIZE - 1) / TILE_SIZE >= map->row) 
         return true;
-
-    /* 
-        [TODO HACKATHON 2-2] FINISHED
-
-        Check every corner of enemy if it's collide or not
-        Return true if it's not walkable
-
-        if(!isWalkable(map->map[...][...])) return true;
-        if(!isWalkable(map->map[...][...])) return true;
-        if(!isWalkable(map->map[...][...])) return true;
-        if(!isWalkable(map->map[...][...])) return true;
-    */
 
     int left = enemyCoord.x / TILE_SIZE;
     int top = enemyCoord.y / TILE_SIZE;

@@ -15,10 +15,6 @@
 
 ALLEGRO_SAMPLE* trophySound;
 
-/*
-    Map Tiles type
-    Hint : Some type might need a background, to configure it try to modify "get_map_offset(Map * map)"
-*/
 typedef enum _BLOCK_TYPE{
     FLOOR,
     WALL,

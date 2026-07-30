@@ -1,3 +1,0 @@
-D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/Panda_Tales.dir
-D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/edit_cache.dir
-D:/Projects/Panda_Tales/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -188,11 +188,6 @@ static void update(void) {
         delete_weapon(&weapon);
         weapon = create_weapon("Assets/sniper.png", "Assets/orange_bullet.png", 150 - currentFireRate*2, 8, weaponDamage + 50);
     }
-    /*
-        [TODO Homework]
-
-        Change the scene if winning/losing to win/lose scene
-    */
     if (keyState[ALLEGRO_KEY_ESCAPE] && pauseTimer == 0) {
         pause = 1;
         pauseTimer = 60;
@@ -279,15 +274,6 @@ static void update(void) {
 
 
     Point Camera;
-    /*
-        [TODO HACKATHON 1-3] FINISHED
-        
-        Calcualte the formula for the Camera
-        Camera.x = ...
-        Camera.y = ...
-
-        Hint: Adjust it based on player position variable, then subtract it with half of the gameplay screen
-    */
     Camera = (Point){ 0, 0 };
     Camera.x = player.coord.x - SCREEN_W / 2;
     Camera.y = player.coord.y - SCREEN_H / 2;
@@ -302,15 +288,6 @@ int validAudio = 1;
 static void draw(void){
     if (pause) return;
     Point Camera;
-    /*
-        [TODO HACKATHON 1-4] FINISHED
-        
-        Calcualte the formula for the Camera
-        Camera.x = ...
-        Camera.y = ...
-
-        Hint: Just copy from the [TODO HACKATHON 1-3]
-    */
     Camera = (Point){ 0, 0 };
     Camera.x = player.coord.x - SCREEN_W / 2;
     Camera.y = player.coord.y - SCREEN_H / 2;
@@ -323,11 +300,6 @@ static void draw(void){
     draw_player(&player, Camera);
     draw_weapon(&weapon, player.coord, Camera);
 
-    /*
-        [TODO Homework]
-        
-        Draw the UI of Health and Total Coins
-    */
     // Low health vignette effect
     if (player.health < maxHealth / 4) { // If health is below 25% of maxHealth
         float alpha = 1.0f - ((float)player.health / (maxHealth / 4)); // Intensity based on health

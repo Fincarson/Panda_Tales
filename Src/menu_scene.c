@@ -60,11 +60,6 @@ static void update(void) {
         change_scene(create_loading_scene());
     }
 
-    /*
-        [TODO HACKATHON 4-3] 
-        
-        Change scene to setting scene when the button is pressed
-    */
     if (mouseState.buttons&& playButton.hovered == true) {
         al_play_sample(buttonSound, SFX_VOLUME, 0.0, 1.0, ALLEGRO_PLAYMODE_ONCE, NULL);
         change_scene(create_loading_scene());

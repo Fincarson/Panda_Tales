@@ -46,12 +46,6 @@ void draw_button(Button button) {
 void update_button(Button* button) {
 	Point mouse = { mouseState.x, mouseState.y };
 	RecArea rect = { button->x, button->y, button->w, button->h };
-	/*
-		[TODO Hackathon 4-2] FINISHED
-		
-		Using function you completed before,
-		determine the button if it's hovered or not (button->hovered)
-	*/
 	button->hovered = mouse_in_rect(mouse, rect);
 }
 
@@ -61,11 +55,6 @@ void destroy_button(Button* button) {
 }
 
 static bool mouse_in_rect(Point mouse, RecArea rect) {
-	/*
-		[TODO Hackathon 4-1] FINISHED
-		
-		Return true if mouse is inside the rectangle
-	*/
 	if (mouse.x > rect.x && mouse.x < (rect.x + rect.w) &&
 		mouse.y > rect.y && mouse.y < (rect.y + rect.h))
 		return true;

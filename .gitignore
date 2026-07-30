@@ -1,0 +1,21 @@
+# Build output
+/x64/
+/cmake-build-*/
+/build/
+/out/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.tlog
+*.log
+
+# IDE
+/.idea/
+/.vs/
+*.vcxproj.user
+
+# OS
+Thumbs.db
+.DS_Store

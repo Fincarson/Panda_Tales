@@ -330,10 +330,6 @@ void draw_map(Map * map, Point cam){
 }
 
 void update_map(Map * map, Point player_coord, int* total_coins){
-    /*
-        Hint: To check if it's collide with object in map, you can use tile_collision function
-        e.g. to update the coins if you touch it
-    */
     int left = player_coord.x / TILE_SIZE;
     int top = player_coord.y / TILE_SIZE;
     int right = (player_coord.x + TILE_SIZE - 1) / TILE_SIZE;

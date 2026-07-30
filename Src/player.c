@@ -102,22 +102,6 @@ void update_player(Player * player, Map* map){
         }
     }
     
-    /*
-        [TODO HACKATHON 1-1] FINISHED
-
-        Player Movement
-        Adjust the movement by player->speed
-
-        if (keyState[ALLEGRO_KEY_W]) {
-            player->coord.y = ...
-            player->direction = ...
-        }
-        if (keyState[ALLEGRO_KEY_S]) {
-            player->coord.y = ...
-            player->direction = ...
-        }
-    */
-
     bool is_moving = false;
 
     player->status = PLAYER_IDLE;
@@ -151,24 +135,6 @@ void update_player(Player * player, Map* map){
         player->coord.y = round((float)original.y / (float)TILE_SIZE) * TILE_SIZE;
     }
     
-    /*
-        [TODO HACKATHON 1-2] FINSIHED
-
-        Player Movement
-        Add/Subtract the movement by player->speed
-
-        if (keyState[ALLEGRO_KEY_A]) {
-            player->coord.y = ...
-            player->direction = ...
-        }
-        if (keyState[ALLEGRO_KEY_D]) {
-            player->coord.y = ...
-            player->direction = ...
-
-    }
-    */
-    //Similar with Hackathon 1-1 but with A and D
-
     if (keyState[ALLEGRO_KEY_A] && (keyState[ALLEGRO_KEY_LSHIFT] || keyState[ALLEGRO_KEY_RSHIFT])) {
         player->coord.x -= player->speed * 1.5;
         player->direction = LEFT;
@@ -202,11 +168,6 @@ void update_player(Player * player, Map* map){
         player->coord.x = round((float)original.x / (float)TILE_SIZE) * TILE_SIZE;
     }
     
-    /*
-        [TODO Homework] FINISHED
-        
-        Calculate the animation tick to draw animation later
-    */
     player->animation_tick = (player->animation_tick + 1) % 64;
 }
 
@@ -218,11 +179,6 @@ void draw_player(Player * player, Point cam){
     
     // Change the flag to flip character
     
-    /*
-        [TODO Homework] FINISHED
-        
-        Draw Animation of Dying, Walking, and Idle
-    */
     int offsetX = 0;
     int offsetY = 0;
     int tint_red = 255;
@@ -276,22 +232,6 @@ static bool isCollision(Player* player, Map* map){
         (player->coord.y + TILE_SIZE - 1) / TILE_SIZE >= map->row)
         return true;
 
-    /*
-
-        [TODO HACKATHON 2-1] FINSIHED
-    
-        Check every corner of enemy if it's collide or not
-
-        We check every corner if it's collide with the wall/hole or not
-        You can activate DRAW_HITBOX in utility.h to see how the collision work
-
-        if(!isWalkable(map->map[...][...])) return true;
-        if(!isWalkable(map->map[...][...])) return true;
-        if(!isWalkable(map->map[...][...])) return true;
-        if(!isWalkable(map->map[...][...])) return true;
-
-    */
-        
     //Store the coordinate value of each corner of the PLAYER character
     int left = player->coord.x / TILE_SIZE;
     int top = player->coord.y / TILE_SIZE;
@@ -313,23 +253,6 @@ void hitPlayer(Player * player, Point enemy_coord, int damage){
         float dX = player->coord.x - enemy_coord.x;
         float angle = atan2(dY, dX);
 
-        /*
-            [TODO Homework] FINISHED
-
-            Game Logic when the player get hit or die
-
-            player->knockback_angle = angle;
-            player->knockback_CD = 32;
-
-            player->health = ...
-            if(player->health <= 0){
-
-                player->health = 0;
-                player->status = ...
-
-                ...
-            }
-        */
         player->knockback_angle = angle;
         player->knockback_CD = 32;
 

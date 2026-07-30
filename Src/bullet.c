@@ -24,31 +24,11 @@ Bullet create_bullet(char* bullet_path, PointFloat coord, float angle, float spe
 }
 // Return true if the bullet collides, so it will be deleted from the list
 bool update_bullet(Bullet * bullet, enemyNode * enemyList, Map * map){
-    /*
-        [TODO Hackathon 3-1] FINISHED
-        
-        Calculate the correct formula to update the bullet,
-        Parameter: bullet->speed, bullet->angle
-
-        bullet->coord.x += bullet->speed * cos(bullet->angle);
-        bullet->coord.y += bullet->speed * sin(bullet->angle);
-    */
     bullet->coord.x += bullet->speed* bulletSpeed * cos(bullet->angle);
     bullet->coord.y += bullet->speed* bulletSpeed * sin(bullet->angle);
     //bullet->coord.x += 4;
     //bullet->coord.y += 0;
     
-    /*
-        [TODO Hackathon 2-3] FINSIHED
-        
-        Return true if the bullet collides, so it will deleted from the lists
-
-        int tile_y = (int)(bullet->coord.x / TILE_SIZE);
-        int tile_x = (int)(bullet->coord.y / TILE_SIZE);
-        if(tile_x < 0 || ...  || map->map[tile_x][tile_y] == ...){
-            return true;
-        }
-    */
     int tile_y = (int)(bullet->coord.y / TILE_SIZE);
     int tile_x = (int)(bullet->coord.x / TILE_SIZE);
     if (tile_x < 0 || tile_y < 0 || tile_x + 1 > map->col-1 || tile_y + 1 > map->row-1 || map->map[tile_y][tile_x] == WALL) {
@@ -60,22 +40,6 @@ bool update_bullet(Bullet * bullet, enemyNode * enemyList, Map * map){
     Point playerCoord = player.coord;
     while(cur != NULL){
         Point enemyCoord = cur->enemy.coord;
-
-        /*
-            [TODO Hackathon 3-2] Hit the enemy FINISHED
-            
-            Return true if the bullet hit the enemy so we can erase the bullet
-
-            In here, we iterate list of enemies until we hit one of them
-
-            Hint: The enemy coordinate is defined at enemyCoord variable,
-            while their width & height are equal to TILE_SIZE
-
-            if(...){
-                hitEnemy(...);
-                return true;
-            }
-        */
 
         if (bullet->playerShooting && bullet->coord.x > enemyCoord.x && bullet->coord.x < enemyCoord.x + TILE_SIZE && bullet->coord.y > enemyCoord.y && bullet->coord.y < enemyCoord.y + TILE_SIZE){
             hitEnemy(cur, bullet->damage, bullet->angle);
